@@ -1,0 +1,7 @@
+ЗАПУСК ПРОЕКТА
+
+1. XAMPP: запустить MySQL. phpMyAdmin -> Импорт -> sql/kinoklub.sql
+2. Скопировать mysql-connector-j-8.0.33.jar в папку lib проекта (рядом с папкой src).
+   Файл лежит в P:\Белас\09.02.07\ПРАКТИКА\УП.03.01\mysql-connector-j-8.0.333. Eclipse: Project -> Build Automatically (должна стоять галочка).
+   File -> Import -> Existing Projects into Workspace -> папка KennelClubApp -> Finish.
+4. src -> MainWindow.java -> Run As -> Java Application.
